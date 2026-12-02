@@ -245,7 +245,6 @@ Tracing uses the standard `OTEL_*` variables.
 uv sync --all-extras
 uv run ruff format src tests && uv run ruff check src tests
 uv run ty check --error-on-warning src tests
-uv run pyright src tests
 uv run pytest --cov
 ```
 

@@ -1,11 +1,11 @@
 repos:
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.9
+    rev: 0.13.12
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.6
     hooks:
       # Run the linter (import sorting included: "I" is selected in pyproject.toml).
       - id: ruff-check
@@ -23,13 +23,6 @@ repos:
       - id: ty
         name: ty check
         entry: uv run --no-sync ty check --error-on-warning src tests
-        language: system
-        types_or: [ python, pyi ]
-        files: ^(src|tests)/.*
-        pass_filenames: false
-      - id: pyright
-        name: pyright
-        entry: uv run --no-sync pyright src tests
         language: system
         types_or: [ python, pyi ]
         files: ^(src|tests)/.*

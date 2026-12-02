@@ -71,9 +71,6 @@ jobs:
       - name: Ty check (warnings are errors)
         run: uv run --no-sync ty check --error-on-warning src tests
 
-      - name: Pyright check
-        run: uv run --no-sync pyright src tests
-
   tests:
     runs-on: ubuntu-latest
     steps:

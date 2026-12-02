@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "fastapi-commons"
-version = "0.14.0"
+version = "0.14.1"
 description = "Re-usable FastAPI code"
 authors = [
     { name = "Oleg Korsak", email = "kamikaze.is.waiting.you@gmail.com" }
@@ -26,11 +26,11 @@ keywords = ["fastapi", "oidc", "prometheus", "opentelemetry", "middleware"]
 requires-python = ">=3.15"
 dependencies = [
     "aiohttp[speedups]~=3.14.5",
-    "fastapi~=0.163.2",
-    "msgspec~=0.22.0",
+    "fastapi~=0.165.0",
+    "msgspec~=0.23.0",
     "prometheus-client~=0.26.0",
     "PyJWT[crypto]~=2.15.1",
-    "python3-commons[authn,database]~=0.32.0",
+    "python3-commons[authn,database]~=0.32.1",
     "SQLAlchemy[asyncio]~=2.1.9",
     "starlette~=1.10.0",
 ]
@@ -47,7 +47,6 @@ otel = [
 [dependency-groups]
 dev = [
     "pre-commit",
-    "pyright",
     "ruff",
     "ty",
     "types-aiobotocore-s3",
