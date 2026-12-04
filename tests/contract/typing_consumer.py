@@ -1,5 +1,5 @@
 """
-Type-checked only (ty and pyright run over tests/): the types a consumer sees from the public API.
+Type-checked only (ty runs over tests/): the types a consumer sees from the public API.
 
 Never executed: pytest does not collect it, and nothing imports it.
 """

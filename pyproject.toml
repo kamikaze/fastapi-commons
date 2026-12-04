@@ -148,25 +148,8 @@ exclude = ["*.pyi"]
 indent-style = "space"
 quote-style = "single"
 
-[tool.pyright]
-pythonVersion = "3.15"
-venvPath = "."
-venv = ".venv"
-typeCheckingMode = "standard"
-reportMatchNotExhaustive = "error"
-reportUnnecessaryComparison = "error"
-reportMissingParameterType = "error"
-reportMissingTypeArgument = "error"
-reportPrivateUsage = "error"
-reportDeprecated = "error"
-
-[[tool.pyright.executionEnvironments]]
-# Tests read private state on purpose and take fixtures as parameters, so these rules apply to src only.
-root = "tests"
-extraPaths = [".", "src"]
-reportDeprecated = false
-reportPrivateUsage = false
-reportMissingParameterType = false
+[tool.ty.rules]
+missing-type-argument = "error"
 
 [tool.pytest]
 asyncio_mode = "strict"
